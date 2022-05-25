@@ -7,5 +7,9 @@ El sistema también permitirá realizar comprar de los productos que se encuentr
 
 Nuestro proyecto involucra a todas esas personas que cuenten con un peludito en su casa y que quieran comprar productos para ellos de manera virtual.
 Como valor agregado esta la opción de crear perfiles de mascotas para llevar su registro comprar productos específicos y sugeridos para ellos.
+# Diagrama de clases
+![WhatsApp Image 2022-05-24 at 10 16 33 PM](https://user-images.githubusercontent.com/37966987/170174130-4cd77f3d-06b4-412c-be19-85594b731641.jpeg)
 
+# Diagrama de arquitectura
+![WhatsApp Image 2022-05-24 at 10 16 57 PM](https://user-images.githubusercontent.com/37966987/170174134-1dfa5a22-c618-41de-a15e-dbcaddafe7fd.jpeg)
 
