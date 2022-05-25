@@ -13,3 +13,7 @@ Como valor agregado esta la opción de crear perfiles de mascotas para llevar su
 # Diagrama de arquitectura
 ![WhatsApp Image 2022-05-24 at 10 16 57 PM](https://user-images.githubusercontent.com/37966987/170174134-1dfa5a22-c618-41de-a15e-dbcaddafe7fd.jpeg)
 
+# Despliegue automático
+![desplie](https://user-images.githubusercontent.com/37966987/170175280-7d5a6722-78c0-4b3e-8523-7189be360927.png)
+
+
